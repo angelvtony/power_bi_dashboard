@@ -1,0 +1,6 @@
+# Project Scope & Anti-Over-Engineering Rules
+- Follow a strict modular Python pipeline + Power BI Desktop architecture.
+- Allowed Python libraries: numpy, pandas, scikit-learn, xgboost, shap, psycopg2-binary, pyyaml, matplotlib, pytest.
+- Forbidden: FastAPI, Flask, Docker, Kafka, Prometheus, Grafana, cloud deployment scripts, or LLM APIs.
+- Prevent data leakage: all feature engineering must use strictly backward-looking windows/lags.
+- Maintain exact database/CSV table schemas: `servers`, `telemetry`, `failures`, `model_outputs`.
